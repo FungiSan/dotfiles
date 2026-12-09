@@ -88,6 +88,17 @@ hl.window_rule({
 })
 
 hl.window_rule({
+	name = "Cemu launcher",
+	match = {
+		initial_class = "info.cemu.Cemu",
+	},
+
+	float = true,
+	move = "center center",
+	--size = "400 700",
+})
+
+hl.window_rule({
 	match = {
 		class = "org.telegram.desktop",
 		--title = "^Telegram.*",

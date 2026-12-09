@@ -14,7 +14,8 @@ local file_manager = "dolphin"
 local code = "alacritty -e nvim"
 local music_player = "alacritty -e rmpc"
 -- local browser      = "chromium --ozone-platform=wayland"
-local browser = "zen-browser"
+-- local browser = "zen-browser"
+local browser = "librewolf"
 
 -- Amount of workspaces used, no more than 10
 local workspaces = 5
