@@ -33,8 +33,9 @@
         "orientation": "horizontal",
         "modules" : [
             "group/group-volume",
-	          "bluetooth",
+	          //"bluetooth",
 	          "group/group-backlight",
+		  "custom/r5-battery",
 	          "tray"
         ]
     },
@@ -273,5 +274,12 @@
         "modules": [
           "backlight"
         ]
+    },
+
+    "custom/r5-battery": {
+        "exec": "~/.config/waybar/scripts/r5-battery.sh",
+        "return-type": "json",
+        "interval": 10,
+        "format": "{}"
     }
 }
