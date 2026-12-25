@@ -1,7 +1,17 @@
-require("config.monitors")
-require("config.env")
-require("config.startup")
-require("config.binds")
-require("config.options")
-require("config.rules")
+-- CachyOS Hyprland Configuration
+
 require("config.animations")
+require("config.autostart")
+require("config.colors")
+require("config.decorations")
+require("config.variables")
+require("config.environment")
+require("config.inputs")
+require("config.binds")
+require("config.misc")
+require("config.monitors")
+require("config.windowrules")
+require("config.workspaces")
+
+-- For Noctalia Color templates
+require("noctalia").apply_theme()
