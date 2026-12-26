@@ -5,6 +5,7 @@ FILE_MANAGER = "dolphin"
 BROWSER = "librewolf"
 EDITOR = "gnome-text-editor --new-window"
 CALCULATOR = "gnome-calculator"
+MUSIC_PLAYER = "rmpc"
 
 -- Monitors
 MONITOR1 = "DP-4"
