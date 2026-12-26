@@ -156,6 +156,7 @@ for i = 1, NUM_WPM do
 	local key = i % 10
 	hl.bind(mainMod .. " + CONTROL + " .. digitCode(key), hl.dsp.focus({ workspace = "m~" .. i }))
 end
+hl.bind(mainMod .. " + grave", hl.dsp.focus({ workspace = "gaming" }))
 
 -- Move to adjacent workspaces and next empty on a given monitor
 -- hl.bind(mainMod .. " + CONTROL + Right", hl.dsp.focus({ workspace = "m+1" }))
